@@ -1,0 +1,25 @@
+{
+  "name": "spendwise-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpendWise REST API (Express + MongoDB)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node scripts/setup-env.js",
+    "dev": "node --watch src/server.js",
+    "demo": "node src/server.js --demo",
+    "start": "node src/server.js",
+    "test": "node --test tests/finance.test.js tests/validators.test.js tests/api.test.js",
+    "test:mongo": "node --test tests/mongo.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}

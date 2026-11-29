@@ -1,0 +1,11 @@
+# Optional: start a local MongoDB with "docker compose up -d"
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - spendwise-data:/data/db
+volumes:
+  spendwise-data:
